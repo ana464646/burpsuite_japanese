@@ -2,6 +2,8 @@
 
 ![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg) ![Java](https://img.shields.io/badge/Java-17+-orange.svg) ![Release](https://img.shields.io/github/v/release/ana464646/burpsuite_japanese)
 
+**Languages:** 日本語 | [English](README.en.md)
+
 > A Burp Suite extension that shows Scanner Issues in Japanese and exports a Japanese report. Requires JDK 17+ and a Montoya-API Burp Suite.
 
 Burp Suite の **診断結果（Scanner Issue）を日本語で読めるようにする**ための拡張です。
